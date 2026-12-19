@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aditya Dange - Portfolio</title>
+  <link rel="icon" type="image/png" href="adityaimage1.jpg" sizes="32x32">
+  <!-- Fonts: Bebas Neue (headings) + Inter (body) -->
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="locked">
+
+  <!-- 1. WHO'S WATCHING? (intro screen) -->
+  <div id="gate">
+    <h1>Who's watching?</h1>
+    <div class="profiles">
+      <button class="profile" style="--c:#E50914"><span><i class="fas fa-user-tie"></i></span>Recruiter</button>
+      <button class="profile" style="--c:#2d7dd2"><span><i class="fas fa-code"></i></span>Developer</button>
+      <button class="profile" style="--c:#2a9d4a"><span><i class="fas fa-smile"></i></span>Friend</button>
+    </div>
+    <button id="skip">Skip &rarr;</button>
+  </div>
+
+  <!-- 2. NAVBAR -->
+  <header id="navbar">
+    <a href="#home" class="logo">ADITYA DANGE</a>
+    <button id="menu-btn" aria-label="Menu"><i class="fas fa-bars"></i></button>
+    <nav id="nav-links">
+      <a href="#home">Home</a><a href="#projects">Projects</a><a href="#skills">Skills</a>
+      <a href="#experience">Experience</a><a href="#education">Education</a><a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- 3. HERO BANNER -->
+  <section id="home" class="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-text">
+      <h1>Hi, I'm Aditya</h1>
+      <h2>Fresher Java / Full Stack Developer</h2>
+      <p>Turning ideas into reality with code.</p>
+      <div class="hero-btns">
+        <a href="#projects" class="btn white">&#9654; View Projects</a>
+        <a href="#contact" class="btn grey">&#9432; Contact Me</a>
+      </div>
+    </div>
+  </section>
+
+  <main>
+    <!-- About Me (same content as before) -->
+    <section id="about" class="about reveal">
+      <img src="adityaimage1.jpg" alt="Aditya Dange" class="avatar">
+      <div>
+        <h2 class="row-title">About Me</h2>
+        <p>Hi, I’m <strong>Aditya Dange</strong>, a passionate and results-driven <strong>Full-Stack Software Engineer</strong> with expertise in building scalable, user-friendly applications. I specialize in <strong>Python, Java, and JavaScript</strong>, and I have hands-on experience in both <strong>frontend and backend development</strong>.</p>
+        <div class="about-icons">
+          <span><i class="fas fa-code"></i> Clean Code</span>
+          <span><i class="fas fa-rocket"></i> Fast Delivery</span>
+          <span><i class="fas fa-lightbulb"></i> Creative Solutions</span>
+        </div>
+        <a href="https://drive.google.com/file/d/1t-6gKBM5E88UUeOqIV17f6q0_E78MBn2/view?usp=sharing" download class="btn white"><i class="fas fa-download"></i> Download Resume</a>
+      </div>
+    </section>
+
+    <!-- 4. ROWS: filled by script.js from the DATA at the top of that file -->
+    <section class="row reveal" id="projects"><h2 class="row-title">My Projects</h2><div class="row-wrap"><button class="arrow left">&#10094;</button><div class="track" data-row="projects"></div><button class="arrow right">&#10095;</button></div></section>
+    <section class="row reveal" id="skills"><h2 class="row-title">Skills</h2><div class="row-wrap"><button class="arrow left">&#10094;</button><div class="track" data-row="skills"></div><button class="arrow right">&#10095;</button></div></section>
+    <section class="row reveal"><h2 class="row-title">Core Strengths</h2><div class="row-wrap"><button class="arrow left">&#10094;</button><div class="track" data-row="strengths"></div><button class="arrow right">&#10095;</button></div></section>
+    <section class="row reveal" id="experience"><h2 class="row-title">Experience</h2><div class="row-wrap"><button class="arrow left">&#10094;</button><div class="track" data-row="experience"></div><button class="arrow right">&#10095;</button></div></section>
+    <section class="row reveal" id="education"><h2 class="row-title">Education</h2><div class="row-wrap"><button class="arrow left">&#10094;</button><div class="track" data-row="education"></div><button class="arrow right">&#10095;</button></div></section>
+    <section class="row reveal" id="certificates"><h2 class="row-title">Certificates</h2><div class="row-wrap"><button class="arrow left">&#10094;</button><div class="track" data-row="certificates"></div><button class="arrow right">&#10095;</button></div></section>
+  </main>
+
+  <!-- 5. CONTACT / FOOTER -->
+  <footer id="contact" class="reveal">
+    <h2 class="row-title">Contact Me</h2>
+    <div class="footer-grid">
+      <form action="https://formspree.io/f/mkgjwnjy" method="POST">
+        <input type="text" name="name" placeholder="Your Name" required>
+        <input type="email" name="email" placeholder="Your Email" required>
+        <textarea name="message" placeholder="Your Message" required></textarea>
+        <button type="submit" class="btn white">Send Message</button>
+      </form>
+      <div class="info">
+        <p><i class="fas fa-envelope"></i> <a href="mailto:adityadange096@gmail.com">adityadange096@gmail.com</a></p>
+        <p><i class="fas fa-phone"></i> <a href="tel:8010453560">8010453560</a></p>
+        <div class="social">
+          <a href="https://github.com/dangeaditya" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+          <a href="https://www.linkedin.com/in/aditya-dange-07a6b7233/" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+          <a href="https://wa.me/+918010453560" target="_blank" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+        </div>
+      </div>
+    </div>
+    <p class="copy">&copy; 2026 Aditya Dange. All rights reserved.</p>
+  </footer>
+
+  <!-- 6. MODAL (popup) -->
+  <div id="modal" aria-hidden="true">
+    <div class="modal-box" role="dialog" aria-modal="true">
+      <button id="modal-close" aria-label="Close">&times;</button>
+      <div class="modal-img" id="m-img"></div>
+      <div class="modal-body">
+        <h2 id="m-title"></h2>
+        <p id="m-desc"></p>
+        <div id="m-bar"></div>
+        <div class="tags" id="m-tags"></div>
+        <div class="btn-row" id="m-btns"></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
